@@ -12,4 +12,7 @@ java -jar wljarbuilder.jar
 
 4.Add the wlfullclient.jar to the client application's classpath.
 
+5. Install jar in local repository:
+mvn install:install-file -Dfile=<path-to-file>
+
 source: https://docs.oracle.com/cd/E24329_01/web.1211/e24378/jarbuilder.htm#SACLT239
