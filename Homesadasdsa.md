@@ -1,1 +1,0 @@
-This wiki contain commands and configuration which may come to use at a later point in time.
