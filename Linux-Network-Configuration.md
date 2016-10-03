@@ -8,8 +8,6 @@ export http_proxy=socks5://127.0.0.1:8080 https_proxy=socks5://127.0.0.1:8080
 
 ## Gateway
 Use command
--> ip route add default via 192.168.1.254
-
+- ip route add default via 192.168.1.254
 or 
-
--> route add default gw {IP-ADDRESS} {INTERFACE-NAME}
+- route add default gw {IP-ADDRESS} {INTERFACE-NAME}
