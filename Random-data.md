@@ -1,0 +1,28 @@
+The rng-tools package can be installed as follows:
+`apt-get install rng-tools`
+
+Next open /etc/default/rng-tools...
+`vi /etc/default/rng-tools`
+
+... and add the line HRNGDEVICE=/dev/urandom:
+`# Configuration for the rng-tools initscript`
+`# $Id: rng-tools.default,v 1.1.2.5 2008-06-10 19:51:37 hmh Exp $`
+
+`# This is a POSIX shell fragment`
+
+`# Set to the input source for random data, leave undefined`
+`# for the initscript to attempt auto-detection.  Set to /dev/null`
+`# for the viapadlock driver.`
+`#HRNGDEVICE=/dev/hwrng`
+`#HRNGDEVICE=/dev/null`
+`HRNGDEVICE=/dev/urandom`
+
+`# Additional options to send to rngd. See the rngd(8) manpage for`
+`# more information.  Do not specify -r/--rng-device here, use`
+`# HRNGDEVICE for that instead.`
+`#RNGDOPTIONS="--hrng=intelfwh --fill-watermark=90% --feed-interval=1"`
+`#RNGDOPTIONS="--hrng=viakernel --fill-watermark=90% --feed-interval=1"`
+`#RNGDOPTIONS="--hrng=viapadlock --fill-watermark=90% --feed-interval=1"`
+
+Now start the rng-tools daemon:
+`/etc/init.d/rng-tools start`
